@@ -31,6 +31,13 @@ cd build/
 cmake --build .
 ```
 
+### CTest
+
+```bash
+cd build/
+ctest
+```
+
 ## Changelog
 
 ### Version 1.0.0 (2025-10-01)
